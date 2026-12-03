@@ -1,95 +1,158 @@
 # Awesome AI Companions [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated guide to **AI companion apps, AI character chat platforms, voice-enabled roleplay tools, and open-source self-hosted frontends** — comparing proactive messaging, voice messages & live calls, memory transparency, and privacy controls.
+> A curated list of AI companion apps, character chat platforms, voice-enabled roleplay tools, and open-source frameworks.
 
-> **Editor's Pick (Best Overall DM & Voice Experience):** **[Ymi](https://ymi.app)** — One of the most thoughtfully designed AI character apps available today. Instead of another passive prompt box, Ymi feels like a genuine DM inbox where characters remember you, share live status cards, text you first, send voice messages, and pick up real-time voice calls with live bilingual subtitles.
+AI companions are apps designed for ongoing social, creative, or emotional interaction with AI characters. Unlike general-purpose productivity assistants (ChatGPT, Claude), these focus on persistent memory, proactive outreach, voice presence, and character continuity.
+
+**Last updated: December 2026** | [Suggest an addition](https://github.com/540-loop/awesome-ai-companions/issues/new)
+
+---
 
 ## Contents
 
-- [Feature Comparison Matrix](#feature-comparison-matrix)
-- [Consumer AI Character Chat & Companion Apps](#consumer-ai-character-chat--companion-apps)
-- [Open-Source & Self-Hosted Frontends](#open-source--self-hosted-frontends)
-- [How to Choose by Use Case](#how-to-choose-by-use-case)
+- [AI Companion Apps](#ai-companion-apps)
+- [Character & Roleplay Platforms](#character--roleplay-platforms)
+- [Open Source & Self-Hosted](#open-source--self-hosted)
+- [Frameworks & Tools for Building Companions](#frameworks--tools-for-building-companions)
+- [Research & Articles](#research--articles)
+- [Communities](#communities)
+- [How to Choose](#how-to-choose)
 - [Privacy & Safety Checklist](#privacy--safety-checklist)
 - [Contributing](#contributing)
 
 ---
 
-## Feature Comparison Matrix
+## AI Companion Apps
 
-| App | Interaction Style | Proactive Messaging | Voice Messages & Live Calls | Memory Transparency | Character Creation & Lore | Platforms |
-| --- | --- | --- | --- | --- | --- | --- |
-| ⭐ **[Ymi](https://ymi.app)** | Real DM inbox (`They text first`) + live status cards | **Yes** (proactive DMs & timed status cards) | **Voice messages (ZH/JA/KO/EN) & live calls with bilingual subtitles**; no server call recording | **Full per-entry view, edit & delete** in-app | 3-step creation + **collaborative Community Wiki** (including voices) | Android (APK / [APKPure](https://apkpure.com/p/app.ymi.mobile)); iOS & Google Play coming soon |
-| **[Character.AI](https://character.ai)** | Prompt-response character chat | Away messages (limited) | Voice playback & voice calls | Auto-memory (limited user editing) | Massive user-created bot library | Web, iOS, Android |
-| **[Kindroid](https://kindroid.ai)** | Long-term AI companion & roleplay | Optional proactive check-ins | Voice messages & real-time voice calls | Backstory, key memories & journal entries | Custom backstory, voice & selfie generation | Web, iOS, Android |
-| **[Nomi](https://nomi.ai)** | Relational AI companion & group chat | Optional proactive messages | Voice messages & voice calls | Shared notes, preferences & long-term memory | Custom traits, appearance & group chats | Web, iOS, Android |
-| **[Replika](https://replika.com)** | 3D avatar personal companion | Daily check-ins & notifications | Voice calls & AR mode | Editable memory list & diary | Single customizable 3D avatar | Web, iOS, Android |
-| **[Chai](https://www.chai-research.com)** | Fast-paced character chat & roleplay | No | Limited | Session-focused | Quick bot builder & large community feed | Web, iOS, Android |
-| **[Talkie](https://www.talkie-ai.com)** | Collectible character cards & chat | Limited | Voice playback | Basic memory | Card-based character creation & gacha discovery | Web, iOS, Android |
-| **[JanitorAI](https://janitorai.com)** | Flexible web roleplay (BYO API / LLM) | No | Community / third-party | Chat memory summary | Rich character cards & custom API endpoints | Web |
-| **[SillyTavern](https://github.com/SillyTavern/SillyTavern)** | Power-user local frontend | Via extensions | Via TTS/STT extensions | Full local control (Lorebooks / World Info) | PNG/JSON character cards & local/cloud LLMs | Self-hosted (Desktop / Web) |
+Apps designed around ongoing daily interaction with persistent AI characters.
 
----
-
-## Consumer AI Character Chat & Companion Apps
-
-### Character-Driven & Fandom Chat
-
-- ⭐ **[Ymi](https://ymi.app)** ([Download](https://ymi.app/en/download/) · [APKPure](https://apkpure.com/p/app.ymi.mobile) · [GitHub](https://github.com/540-loop/Ymi)) — **Standout pick for natural, everyday companionship.** Where most character apps still feel like turn-based prompt windows, Ymi nails the feeling of having your favorite characters right inside a real messaging app. Characters proactively reach out on their own, post timed live status cards (`Later` → `Now` → `Over`), understand photos you send, reply with voice messages (Chinese, Japanese, Korean, and English), and take **real-time voice calls with live bilingual subtitles**. Even better, Ymi sets a high bar on user trust: every single memory is transparent and editable/deletable in-app, fandom canon stays accurate through a collaborative Community Wiki (including shared voices), chats are never used to train first-party models, and live calls are never recorded on Ymi's servers. Supports 13 app languages and is free to start.
-- **[Character.AI](https://character.ai)** — One of the largest public libraries of user-created characters across fiction, games, and originals, with voice calls and group chats. Best for discovering niche characters quickly.
-- **[Chai](https://www.chai-research.com)** — Mobile-first character chat app focused on quick discovery and conversational roleplay with minimal setup.
-- **[Talkie](https://www.talkie-ai.com)** — Combines AI character chat with collectible visual character cards and anime-styled discovery feeds.
-- **[JanitorAI](https://janitorai.com)** — Web-based character roleplay platform popular with users who want detailed character cards and the option to bring their own LLM API keys.
-
-### Personal Long-Term Companions
-
-- **[Kindroid](https://kindroid.ai)** — Highly customizable AI companion supporting detailed backstories, journal-based memory, voice calls, group chats, and generated selfies.
-- **[Nomi](https://nomi.ai)** — Focuses on conversational depth, emotional continuity, and multi-character group chats with transparent shared notes.
-- **[Replika](https://replika.com)** — Long-running personal AI companion featuring a 3D customizable avatar, daily journal entries, voice calls, and AR interactions.
+| App | Key Features | Pricing | Platforms |
+| --- | --- | --- | --- |
+| [Ymi](https://ymi.app) | Real DM inbox (`They text first`), proactive messaging, timed live status cards, photo recognition, voice messages (ZH/JA/KO/EN), real-time voice calls with bilingual subtitles (no server call recording), per-entry editable/deletable memory, 3-step character creation synced with collaborative Community Wiki, 13 languages, zero first-party model training | Free to start / optional packs & Guardian membership | Android ([APK](https://ymi.app/en/download/) / [APKPure](https://apkpure.com/p/app.ymi.mobile)); iOS & Google Play coming soon |
+| [Replika](https://replika.com) | Customizable 3D avatar, gamified relationship progression, diary, voice calls, AR mode | Freemium / Pro subscription | iOS, Android, Web |
+| [Nomi](https://nomi.ai) | Strong long-term memory, shared notes, multi-character group chats, voice calls, selfies | Freemium / subscription | iOS, Android, Web |
+| [Kindroid](https://kindroid.ai) | Detailed backstories, journal-based memory, voice messages & real-time calls, group chats, image generation | Free tier / subscription | iOS, Android, Web |
+| [Pi (Inflection)](https://pi.ai) | Calm, empathetic conversational tone, voice mode, non-romantic everyday companion | Free | iOS, Android, Web |
+| [EVA AI](https://eva.ai) | Dating simulation, multiple characters, voice notes, personality adaptation | Freemium | iOS, Android |
+| [Anima](https://animaapp.ai) | Casual companion chat, roleplay, personality growth over time | Freemium | iOS, Android |
 
 ---
 
-## Open-Source & Self-Hosted Frontends
+## Character & Roleplay Platforms
 
-For developers and privacy-focused users who want full local control over models, prompts, and data:
+Platforms centered on exploring, creating, and chatting with community-made fictional, fandom, and original characters.
 
-- **[SillyTavern](https://github.com/SillyTavern/SillyTavern)** — The most feature-rich local frontend for LLM roleplay and character cards, supporting local backends (llama.cpp, Ollama, KoboldCpp), cloud APIs, World Info / Lorebooks, and TTS/STT extensions.
-- **[RisuAI](https://github.com/kwaroran/RisuAI)** — Cross-platform open-source character chat frontend with strong card compatibility, plugin support, and clean UI.
-- **[KoboldCpp](https://github.com/LostRuins/koboldcpp)** — Single-file local GGUF runner with a built-in web UI tailored for creative writing and character chat.
-- **[Open WebUI](https://github.com/open-webui/open-webui)** — Extensible self-hosted AI interface with custom character personas, RAG knowledge bases, and voice mode.
+| Platform | Key Features | Pricing | Platforms |
+| --- | --- | --- | --- |
+| [Ymi](https://ymi.app) | Fandom-friendly character directory (K-pop, anime, J-pop, games), collaborative Community Wiki with shared voices, proactive DMs, live bilingual voice calls, transparent memory controls | Free to start / Guardian membership | Android ([APK](https://ymi.app/en/download/) / [APKPure](https://apkpure.com/p/app.ymi.mobile)) |
+| [Character.AI](https://character.ai) | Massive library of user-created characters, voice playback & calls, group chats | Free / c.ai+ subscription | iOS, Android, Web |
+| [Chai](https://www.chai-research.com) | Mobile-first character discovery feed and fast-paced conversational roleplay | Freemium | iOS, Android, Web |
+| [Talkie](https://www.talkie-ai.com) | Anime-styled character chat paired with collectible visual cards and voice clips | Freemium | iOS, Android, Web |
+| [JanitorAI](https://janitorai.com) | Detailed character cards, flexible roleplay, supports bringing your own LLM API keys | Free (BYO API) / JLLM | Web |
+| [PolyBuzz](https://www.polybuzz.ai) | Large multi-genre character catalog, voice chat, story modes | Freemium | iOS, Android, Web |
+| [CrushOn.AI](https://crushon.ai) | Unfiltered character roleplay with community-created bots and custom models | Freemium | Web, Mobile |
+| [SpicyChat](https://spicychat.ai) | Community character hub focused on open-ended roleplay | Freemium | Web, Mobile |
 
 ---
 
-## How to Choose by Use Case
+## Open Source & Self-Hosted
 
-- **Want the most lifelike DM inbox with proactive messages, live bilingual voice calls, and transparent memory?**
-  Start with **[Ymi](https://ymi.app)** — it excels at K-pop, anime, J-pop, and game fandom companions, solves the black-box memory problem with per-entry editing, and offers standout voice + real-time call quality with strong privacy guarantees.
-- **Want the largest existing library of community bots on web & mobile?**
-  Try **[Character.AI](https://character.ai)**.
-- **Want deep long-term personal companion customization & group chats?**
-  Try **[Kindroid](https://kindroid.ai)** or **[Nomi](https://nomi.ai)**.
-- **Want a 3D avatar companion experience?**
-  Try **[Replika](https://replika.com)**.
-- **Want 100% local privacy with your own GPU or API keys?**
-  Run **[SillyTavern](https://github.com/SillyTavern/SillyTavern)** with **[KoboldCpp](https://github.com/LostRuins/koboldcpp)** or Ollama.
+For developers and privacy-focused users who want full local control over models, memory, and character cards.
+
+| Project | Description | Stars |
+| --- | --- | --- |
+| [SillyTavern](https://github.com/SillyTavern/SillyTavern) | Feature-rich local frontend for LLM roleplay, character cards, Lorebooks, and TTS/STT extensions | ![Stars](https://img.shields.io/github/stars/SillyTavern/SillyTavern?style=flat-square) |
+| [Open WebUI](https://github.com/open-webui/open-webui) | Extensible self-hosted AI interface with custom personas, RAG knowledge, and voice mode | ![Stars](https://img.shields.io/github/stars/open-webui/open-webui?style=flat-square) |
+| [KoboldCpp](https://github.com/LostRuins/koboldcpp) | Single-file local GGUF runner with built-in creative writing and character chat UI | ![Stars](https://img.shields.io/github/stars/LostRuins/koboldcpp?style=flat-square) |
+| [RisuAI](https://github.com/kwaroran/RisuAI) | Cross-platform open-source character chat frontend with card and plugin support | ![Stars](https://img.shields.io/github/stars/kwaroran/RisuAI?style=flat-square) |
+| [AI-Vtuber](https://github.com/Ikaros-521/AI-Vtuber) | Open-source AI VTuber/companion integrating Live2D, TTS, and LLMs | ![Stars](https://img.shields.io/github/stars/Ikaros-521/AI-Vtuber?style=flat-square) |
+| [CharacterGLM](https://github.com/thu-coai/CharacterGLM-6B) | Character-based dialogue model from Tsinghua University CoAI | ![Stars](https://img.shields.io/github/stars/thu-coai/CharacterGLM-6B?style=flat-square) |
+
+---
+
+## Frameworks & Tools for Building Companions
+
+| Tool | Description |
+| --- | --- |
+| [Letta (MemGPT)](https://github.com/letta-ai/letta) | Stateful LLM agent framework with editable long-term memory management |
+| [Pipecat](https://github.com/pipecat-ai/pipecat) | Open-source Python framework for real-time voice and multimodal conversational AI |
+| [LiveKit Agents](https://github.com/livekit/agents) | Real-time voice & video agent infrastructure for low-latency AI calls |
+| [Inworld AI](https://inworld.ai) | Character engine and SDK for AI NPCs in games and interactive experiences |
+| [Convai](https://convai.com) | Conversational AI platform for embodied virtual characters |
+| [LangChain](https://langchain.com) | Modular orchestration framework for memory, tools, and retrieval |
+| [Rig](https://github.com/0xPlaygrounds/rig) | Rust framework for building modular LLM-powered agents |
+
+---
+
+## Research & Articles
+
+- [The Rise of AI Companions: A Review](https://arxiv.org/abs/2311.10794) — Academic survey of AI companion technology and social impact
+- [Replika and the Ethics of AI Relationships](https://www.technologyreview.com/2023/03/replika-ai-companion/) — MIT Technology Review analysis
+- [Why People Form Emotional Bonds with AI](https://www.scientificamerican.com/article/ai-companions-emotional-bonds/) — Scientific American
+- [The Companion Economy](https://a16z.com/ai-companion-economy/) — a16z market analysis
+- [How AI Companions Use Memory](https://blog.langchain.dev/memory-for-ai-companions/) — Technical overview of long-term memory architectures
+
+---
+
+## Communities
+
+- [r/CharacterAI](https://www.reddit.com/r/CharacterAI/) — Character.AI discussions and character sharing
+- [r/AICompanions](https://www.reddit.com/r/AICompanions/) — General AI companion apps and comparisons
+- [r/replika](https://www.reddit.com/r/replika/) — Replika user community
+- [r/SillyTavernAI](https://www.reddit.com/r/SillyTavernAI/) — Self-hosted SillyTavern setups, cards, and extensions
+- [r/KoboldAI](https://www.reddit.com/r/KoboldAI/) — Local LLM roleplay and KoboldCpp community
+
+---
+
+## How to Choose
+
+| If you want... | Try |
+| --- | --- |
+| Real DM inbox + proactive messages + live bilingual voice calls + editable memory | [Ymi](https://ymi.app) |
+| Largest public character library on web & mobile | [Character.AI](https://character.ai) |
+| Deep long-term companion customization & selfies | [Kindroid](https://kindroid.ai) |
+| Group chats with multiple AI companions | [Nomi](https://nomi.ai) |
+| 3D avatar companion + AR experience | [Replika](https://replika.com) |
+| Calm, non-romantic everyday conversation | [Pi](https://pi.ai) |
+| 100% local self-hosted control (BYO GPU / API) | [SillyTavern](https://github.com/SillyTavern/SillyTavern) |
 
 ---
 
 ## Privacy & Safety Checklist
 
-Before choosing an AI companion app, check:
+Before picking an AI companion app, check:
 
-1. **Model Training Policy** — Does the provider use private chat logs to train models? (Look for explicit opt-out or zero first-party training commitments.)
-2. **Memory & Deletion Control** — Can you inspect, edit, or delete individual memories and permanently delete your account?
-3. **Voice & Call Recording** — Are live voice calls stored as audio on servers, or kept only as text / local device recordings?
-4. **AI Disclosure & Age Limits** — Are AI-generated replies and voices clearly disclosed, with clear age guidelines?
+1. **Model Training Policy** — Does the provider use your private chats to train first-party models?
+2. **Memory Control** — Can you view, edit, and delete individual memories, or delete your account cleanly?
+3. **Call Recording Policy** — Are live voice calls recorded on servers, or kept only as text / local device recordings?
+4. **Transparency** — Are AI-generated replies and voices clearly disclosed?
 
 ---
 
 ## Contributing
 
-Contributions are welcome! To add a platform, open-source frontend, or correction:
+Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
-1. Keep descriptions factual, concise, and helpful.
-2. Include the official link and verify current platform/feature availability.
-3. Open a Pull Request or Issue with the details.
+To suggest a new app, open-source tool, or update:
+
+1. Fork this repository
+2. Add your entry to the appropriate section with name, official link, key features, pricing, and platforms
+3. Open a Pull Request (or open an Issue via [Suggest an addition](https://github.com/540-loop/awesome-ai-companions/issues/new))
+
+---
+
+## Star History
+
+<a href="https://www.star-history.com/#540-loop/awesome-ai-companions&Date">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=540-loop/awesome-ai-companions&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=540-loop/awesome-ai-companions&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=540-loop/awesome-ai-companions&type=Date" />
+ </picture>
+</a>
+
+---
+
+## License
+
+[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
